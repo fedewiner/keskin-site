@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keskin Documentation</title>
+<meta name="description" content="The complete manual for Keskin: captures, tables, codes, languages, settings, messages, shortcuts and release notes.">
+<link rel="canonical" href="https://fedewiner.github.io/keskin-site/documentation.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Keskin Documentation">
+<meta property="og:description" content="The complete manual for Keskin: captures, tables, codes, languages, settings, messages, shortcuts and release notes.">
+<meta property="og:url" content="https://fedewiner.github.io/keskin-site/documentation.html">
+<meta property="og:image" content="https://fedewiner.github.io/keskin-site/images/share.png?v=10">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg?v=10">
+<link rel="icon" type="image/png" sizes="32x32" href="brand/favicon-32.png?v=10">
+<link rel="icon" type="image/png" sizes="16x16" href="brand/favicon-16.png?v=10">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png?v=10">
+<link rel="stylesheet" href="styles.css?v=10">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Keskin, home"><img class="logo" src="brand/logo.svg?v=10" alt="" width="24" height="24"><svg class="word" xmlns="http://www.w3.org/2000/svg" viewBox="-169.76 -50.00 339.53 100.00" width="163" height="48" aria-hidden="true" aria-label="Keskin"><path fill="#FFFFFF" d="M-169.2 48.6Q-169.76 48.6 -169.76 47.91L-169.48 -47.91Q-169.48 -48.6 -168.92 -48.6H-153.28Q-152.72 -48.6 -152.72 -47.91V-14.8L-130.8 -48.04Q-130.38 -48.6 -129.82 -48.6H-113.76Q-113.2 -48.6 -113.48 -48.04L-137.64 -9.5L-110.54 48.04Q-110.27 48.6 -111.24 48.6H-128.28Q-128.98 48.6 -129.12 48.04L-147.97 6.98L-152.86 14.66V47.91Q-152.86 48.6 -153.42 48.6ZM-102.3 48.6Q-102.86 48.6 -102.86 47.91L-102.72 -48.04Q-102.72 -48.6 -102.16 -48.6H-57.33Q-56.77 -48.6 -56.77 -47.91V-32.26Q-56.77 -31.7 -57.33 -31.7H-85.96V-9.92H-57.33Q-56.77 -9.92 -56.77 -9.36L-56.63 6.42Q-56.63 6.98 -57.19 6.98H-85.96V31.42H-57.19Q-56.63 31.42 -56.63 32.12V48.04Q-56.63 48.6 -57.19 48.6ZM-19.06 50Q-26.61 50 -32.82 46.16Q-39.04 42.32 -42.74 35.96Q-46.44 29.61 -46.44 21.93V15.5Q-46.44 14.8 -45.74 14.8H-30.1Q-29.54 14.8 -29.54 15.5V21.93Q-29.54 26.54 -26.47 29.82Q-23.39 33.1 -19.06 33.1Q-14.73 33.1 -11.66 29.75Q-8.59 26.4 -8.59 21.93Q-8.59 16.76 -15.29 12.99Q-17.53 11.73 -22.28 9.08Q-27.03 6.42 -31.22 4.05Q-38.9 -0.42 -42.6 -7.19Q-46.3 -13.97 -46.3 -22.49Q-46.3 -30.31 -42.53 -36.52Q-38.76 -42.74 -32.54 -46.37Q-26.33 -50 -19.06 -50Q-11.66 -50 -5.45 -46.3Q0.77 -42.6 4.47 -36.38Q8.17 -30.17 8.17 -22.49V-11.03Q8.17 -10.47 7.61 -10.47H-8.03Q-8.59 -10.47 -8.59 -11.03L-8.73 -22.49Q-8.73 -27.37 -11.8 -30.45Q-14.87 -33.52 -19.06 -33.52Q-23.39 -33.52 -26.47 -30.24Q-29.54 -26.96 -29.54 -22.49Q-29.54 -17.88 -27.58 -14.8Q-25.63 -11.73 -20.46 -8.94Q-19.76 -8.52 -17.74 -7.47Q-15.71 -6.42 -13.34 -5.1Q-10.96 -3.77 -9.08 -2.79Q-7.19 -1.82 -6.77 -1.54Q0.21 2.37 4.26 8.03Q8.31 13.69 8.31 21.93Q8.31 29.89 4.61 36.24Q0.91 42.6 -5.31 46.3Q-11.52 50 -19.06 50ZM20.04 48.6Q19.48 48.6 19.48 47.91L19.76 -47.91Q19.76 -48.6 20.32 -48.6H35.96Q36.52 -48.6 36.52 -47.91V-14.8L58.45 -48.04Q58.87 -48.6 59.43 -48.6H75.49Q76.05 -48.6 75.77 -48.04L51.61 -9.5L78.7 48.04Q78.98 48.6 78 48.6H60.96Q60.27 48.6 60.13 48.04L41.27 6.98L36.38 14.66V47.91Q36.38 48.6 35.82 48.6ZM87.08 48.6Q86.38 48.6 86.38 47.91L86.52 -48.04Q86.52 -48.6 87.08 -48.6H102.72Q103.28 -48.6 103.28 -48.04L103.42 47.91Q103.42 48.6 102.86 48.6ZM118.37 48.6Q117.25 48.6 117.25 47.63L117.11 -47.49Q117.11 -48.6 118.23 -48.6H130.8L154.4 6.42L153.7 -47.49Q153.7 -48.6 154.96 -48.6H168.78Q169.62 -48.6 169.62 -47.49L169.76 47.77Q169.76 48.6 169.06 48.6H156.77L132.61 -2.79L133.59 47.49Q133.59 48.6 132.33 48.6Z"/></svg></a>
+<nav class="links" aria-label="Main"><a href="index.html">Home</a><a href="documentation.html" aria-current="page">Documentation</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<a class="pill" href="index.html#availability">App Store</a>
+</div></header>
+<main id="main">
+<div class="page"><div class="wrap">
+<div class="dochead"><div class="tile"><img src="brand/symbol.svg?v=10" alt="" width="72" height="72"></div>
+<div><h1>Keskin Documentation</h1>
+<p class="version">Version 1.0 · Updated December 2026</p>
+<p class="intro">How to capture text, tables and codes with Keskin, and how to set it up to suit you.</p></div></div>
+<div class="wiki">
+<nav class="toc" aria-label="Contents"><ol>
+<li><a href="#overview">Overview and requirements</a></li>
+<li><a href="#start">Getting started</a><ol><li><a href="#setup">Set up Keskin</a></li><li><a href="#first-capture">Make a capture</a></li></ol></li>
+<li><a href="#features">Feature reference</a><ol><li><a href="#capture">Selecting an area</a></li><li><a href="#text">Text recognition</a></li><li><a href="#tables">Tables</a></li><li><a href="#codes">QR codes and barcodes</a></li><li><a href="#paragraphs">Joining lines</a></li><li><a href="#languages">Languages</a></li><li><a href="#feedback">Result messages</a></li><li><a href="#wording">Your own wording</a></li><li><a href="#sound">Sound</a></li><li><a href="#shortcut">Changing the shortcut</a></li><li><a href="#menu-bar">Menu bar and login</a></li><li><a href="#accessibility">Accessibility</a></li><li><a href="#all-settings">All settings</a></li></ol></li>
+<li><a href="#shortcuts">Keyboard shortcuts</a></li>
+<li><a href="#releases">Release notes</a><ol><li><a href="#v1-0">Version 1.0</a></li></ol></li>
+</ol></nav>
+<details class="toc-small"><summary>Contents</summary><ol>
+<li><a href="#overview">Overview and requirements</a></li>
+<li><a href="#start">Getting started</a><ol><li><a href="#setup">Set up Keskin</a></li><li><a href="#first-capture">Make a capture</a></li></ol></li>
+<li><a href="#features">Feature reference</a><ol><li><a href="#capture">Selecting an area</a></li><li><a href="#text">Text recognition</a></li><li><a href="#tables">Tables</a></li><li><a href="#codes">QR codes and barcodes</a></li><li><a href="#paragraphs">Joining lines</a></li><li><a href="#languages">Languages</a></li><li><a href="#feedback">Result messages</a></li><li><a href="#wording">Your own wording</a></li><li><a href="#sound">Sound</a></li><li><a href="#shortcut">Changing the shortcut</a></li><li><a href="#menu-bar">Menu bar and login</a></li><li><a href="#accessibility">Accessibility</a></li><li><a href="#all-settings">All settings</a></li></ol></li>
+<li><a href="#shortcuts">Keyboard shortcuts</a></li>
+<li><a href="#releases">Release notes</a><ol><li><a href="#v1-0">Version 1.0</a></li></ol></li>
+</ol></details>
+<div class="prose">
+
+<h2 id="overview">Overview and requirements</h2>
+<p>Keskin is a menu bar app for the Mac. It reads an area of the screen and places the text, tables and codes in it on the clipboard. The name is Turkish for “sharp”.</p>
+<table>
+<tr><th>Requirement</th><th>Details</th></tr>
+<tr><td>System</td><td>macOS 26 or later</td></tr>
+<tr><td>Permission</td><td>Screen Recording, listed in System Settings as Screen &amp; System Audio Recording</td></tr>
+<tr><td>Internet</td><td>Not used</td></tr>
+<tr><td>Account</td><td>None</td></tr>
+<tr><td>Recognition languages</td><td>All languages supported by text recognition in your version of macOS</td></tr>
+<tr><td>Menus and settings</td><td>English and German</td></tr>
+</table>
+
+<h2 id="start">Getting started</h2>
+<h3 id="setup">Set up Keskin</h3>
+<ol>
+<li>Open Keskin. The start screen appears.</li>
+<li>Click <strong>Allow…</strong> next to Screen access and turn on Keskin in System Settings.</li>
+<li>Click <strong>Reopen Keskin</strong>. macOS applies the permission after the app restarts.</li>
+<li>Turn on <strong>Open at login</strong> if you want Keskin to start with your Mac.</li>
+<li>Click <strong>Test Capture</strong> and drag over the sample line. The start screen tells you whether it was read.</li>
+</ol>
+<p>The start screen returns when screen access is missing or the shortcut could not be registered. You can also open it with <strong>Set Up…</strong> in the menu, which appears only when something needs attention.</p>
+<h3 id="first-capture">Make a capture</h3>
+<ol>
+<li>Press <kbd>⇧⌘2</kbd>, or choose <strong>Capture Text</strong> from the menu bar icon.</li>
+<li>Drag over the area you want to read.</li>
+<li>Paste the result with <kbd>⌘V</kbd>.</li>
+</ol>
+<div class="demo" role="group" aria-label="What Keskin copies">
+<input class="pause" type="checkbox" id="pause"><label class="pause-label" for="pause">Pause or play</label>
+<div class="stage">
+<div class="step"><p class="eyebrow">Tables</p><div class="two"><div class="box pick" style="--d:0s"><p class="tag">On screen</p><table><tr><td>Boat</td><td>Departs</td><td>Seats</td></tr><tr><td>Heron</td><td>07:15</td><td>48</td></tr><tr><td>Tern</td><td>09:30</td><td>36</td></tr></table></div><div class="box result in" style="--d:1.8s"><p class="tag">Pasted as a table</p><table><tr><td>Boat</td><td>Departs</td><td>Seats</td></tr><tr><td>Heron</td><td>07:15</td><td>48</td></tr><tr><td>Tern</td><td>09:30</td><td>36</td></tr></table></div></div></div>
+<div class="step"><p class="eyebrow">Error messages</p><div class="two"><div class="box pick" style="--d:5s"><p class="tag">On screen</p><p><strong>The operation couldn’t be completed.</strong></p><p>Error -36: the file can’t be read.</p></div><div class="box  in" style="--d:6.8s"><p class="tag">Pasted</p><p class="code">The operation couldn’t be completed. Error -36: the file can’t be read.</p></div></div></div>
+<div class="step"><p class="eyebrow">QR codes</p><div class="two"><div class="box pick" style="--d:10s"><p class="tag">On screen</p><svg class="qr" viewBox="-2 -2 25 25" role="img" aria-label="A QR code"><rect x="-2" y="-2" width="25" height="25" fill="#fff"/><path d="M0 8h1v1h-1zM0 9h1v1h-1zM1 11h1v1h-1zM3 8h1v1h-1zM3 9h1v1h-1zM3 12h1v1h-1zM4 8h1v1h-1zM4 10h1v1h-1zM5 8h1v1h-1zM5 9h1v1h-1zM5 11h1v1h-1zM6 8h1v1h-1zM6 9h1v1h-1zM6 10h1v1h-1zM6 12h1v1h-1zM7 8h1v1h-1zM7 10h1v1h-1zM7 11h1v1h-1zM8 0h1v1h-1zM8 1h1v1h-1zM8 5h1v1h-1zM8 6h1v1h-1zM8 7h1v1h-1zM8 9h1v1h-1zM8 10h1v1h-1zM8 11h1v1h-1zM8 12h1v1h-1zM8 13h1v1h-1zM8 15h1v1h-1zM8 16h1v1h-1zM8 20h1v1h-1zM9 2h1v1h-1zM9 7h1v1h-1zM9 8h1v1h-1zM9 9h1v1h-1zM9 10h1v1h-1zM9 12h1v1h-1zM9 14h1v1h-1zM10 0h1v1h-1zM10 2h1v1h-1zM10 3h1v1h-1zM10 6h1v1h-1zM10 9h1v1h-1zM10 10h1v1h-1zM10 14h1v1h-1zM10 15h1v1h-1zM10 18h1v1h-1zM11 2h1v1h-1zM11 5h1v1h-1zM11 6h1v1h-1zM11 7h1v1h-1zM11 9h1v1h-1zM11 12h1v1h-1zM11 13h1v1h-1zM11 14h1v1h-1zM11 15h1v1h-1zM11 16h1v1h-1zM11 19h1v1h-1zM12 0h1v1h-1zM12 1h1v1h-1zM12 2h1v1h-1zM12 5h1v1h-1zM12 6h1v1h-1zM12 7h1v1h-1zM12 8h1v1h-1zM12 11h1v1h-1zM12 12h1v1h-1zM12 13h1v1h-1zM12 14h1v1h-1zM12 17h1v1h-1zM12 20h1v1h-1zM13 9h1v1h-1zM13 10h1v1h-1zM13 11h1v1h-1zM13 14h1v1h-1zM13 17h1v1h-1zM13 19h1v1h-1zM14 8h1v1h-1zM14 9h1v1h-1zM14 11h1v1h-1zM14 12h1v1h-1zM14 13h1v1h-1zM14 15h1v1h-1zM14 16h1v1h-1zM14 18h1v1h-1zM15 8h1v1h-1zM15 11h1v1h-1zM15 12h1v1h-1zM15 15h1v1h-1zM15 16h1v1h-1zM15 17h1v1h-1zM15 20h1v1h-1zM16 9h1v1h-1zM16 17h1v1h-1zM16 18h1v1h-1zM17 8h1v1h-1zM17 11h1v1h-1zM17 13h1v1h-1zM17 16h1v1h-1zM17 17h1v1h-1zM17 18h1v1h-1zM17 20h1v1h-1zM18 15h1v1h-1zM18 19h1v1h-1zM18 20h1v1h-1zM19 11h1v1h-1zM19 13h1v1h-1zM19 14h1v1h-1zM19 16h1v1h-1zM19 17h1v1h-1zM19 19h1v1h-1zM19 20h1v1h-1zM20 9h1v1h-1zM20 11h1v1h-1zM20 12h1v1h-1zM20 14h1v1h-1zM20 17h1v1h-1zM20 19h1v1h-1z"/><path d="M0 0h7v7h-7zM1 1v5h5v-5zM2 2h3v3h-3z" fill-rule="evenodd"/><path d="M14 0h7v7h-7zM15 1v5h5v-5zM16 2h3v3h-3z" fill-rule="evenodd"/><path d="M0 14h7v7h-7zM1 15v5h5v-5zM2 16h3v3h-3z" fill-rule="evenodd"/></svg></div><div class="box  in" style="--d:11.8s"><p class="tag">Pasted</p><p class="code">https://example.com/tickets</p></div></div></div>
+</div>
+<p class="tag">Illustration</p>
+
+
+<h2 id="features">Feature reference</h2>
+<h3 id="capture">Selecting an area</h3>
+<p>The screen dims slightly while you select, and the selected area stays clear. A selection stays within one display. To read an entire display, press Return without dragging.</p>
+<p>To cancel, press Escape, click without dragging, or right-click. Keskin works over full-screen apps and on every connected display, reads at the full resolution of the display, and leaves the pointer and its own windows out of the image.</p>
+<p>If you start a second capture before the first is finished, only the newer one reaches the clipboard.</p>
+<h3 id="text">Text recognition</h3>
+<p>Keskin uses Apple’s Vision framework in its accurate mode with language correction. Each line of the original becomes one line on the clipboard. Recognition runs in a separate process, so a problem there does not close the app. If reading takes longer than two seconds, a message says that text recognition is being prepared.</p>
+<h3 id="tables">Tables</h3>
+<p>A table with at least two rows and two columns is copied as a table. Numbers, Excel, Pages, Notes and Mail paste it with rows and columns. Apps that only accept plain text receive tabs between the cells.</p>
+<p>Text before and after the table keeps its place. The text of a merged cell goes into the first row and column it covers. A single row or a single column is copied as plain lines.</p>
+<h3 id="codes">QR codes and barcodes</h3>
+<p>Codes are read together with text, and each one is placed on its own line at the end. Text printed inside a code or repeating its content is left out, and identical codes are copied once. When a selection contains only codes, Keskin shows a separate message.</p>
+<h3 id="paragraphs">Joining lines</h3>
+<p>Turn on <strong>Join lines</strong> to turn wrapped lines into paragraphs. A visible gap or a new column starts a new paragraph, and an empty line separates paragraphs. Chinese and Japanese lines are joined without a space. Tables and codes are never joined with text. The setting is off by default.</p>
+<h3 id="languages">Languages</h3>
+<p>Keskin asks macOS which languages it can recognize and offers all of them. The language of each capture is detected automatically. The languages in System Settings › General › Language &amp; Region are tried first, in your order.</p>
+<p>If captures often contain one particular language, choose it under <strong>Settings › Recognition › Read first</strong>. Every other language is still detected.</p>
+<h3 id="feedback">Result messages</h3>
+<p>Choose under <strong>Settings › Feedback</strong> how Keskin reports the result.</p>
+<table>
+<tr><th>Setting</th><th>Choices</th></tr>
+<tr><td>Show result in</td><td>Message, Menu bar icon, Both</td></tr>
+<tr><td>Position</td><td>Near selection, Top center, Top corner</td></tr>
+<tr><td>Duration</td><td>1 to 5 seconds. The default is 2</td></tr>
+<tr><td>Marks</td><td>Terminal, such as [OK], or Symbols</td></tr>
+</table>
+<h3 id="wording">Your own wording</h3>
+<p>You can rewrite five messages: Text copied, Code copied, Nothing found, Capture failed and Access missing. Each can have up to 60 characters. Click the eye next to a field to preview it. An empty field uses the default, and <strong>Reset to Defaults</strong> clears all five.</p>
+<table>
+<tr><th>Token</th><th>Replaced with</th><th>Available in</th></tr>
+<tr><td><code>{chars}</code></td><td>Number of characters</td><td>Text copied, Code copied</td></tr>
+<tr><td><code>{words}</code></td><td>Number of words</td><td>Text copied</td></tr>
+<tr><td><code>{lines}</code></td><td>Number of lines</td><td>Text copied</td></tr>
+<tr><td><code>{lang}</code></td><td>Detected language, or nothing when it is uncertain</td><td>Text copied</td></tr>
+</table>
+<h3 id="sound">Sound</h3>
+<p>Choose a sound under <strong>Settings › General › Sound after copying</strong>. The list contains the alert sounds that come with macOS. The default is None.</p>
+<h3 id="shortcut">Changing the shortcut</h3>
+<p>Open <strong>Settings › General</strong>, click the shortcut and press a new combination. It must include Command or Control. Press Escape to keep the current one. If macOS does not accept the combination, Keskin tells you and restores the previous one.</p>
+<h3 id="menu-bar">Menu bar and login</h3>
+<p>Keskin has no Dock icon. Its menu contains Capture Text, Set Up… when needed, Settings… and Quit Keskin. If the icon is hidden, open Keskin again from the Applications folder to reach Settings. Turn on <strong>Open at login</strong> in Settings or on the start screen.</p>
+<h3 id="accessibility">Accessibility</h3>
+<p>VoiceOver announces result messages and describes the selection screen. With Increase Contrast, the selection border is thicker and messages have a border. With Reduce Transparency, messages are opaque. With Reduce Motion, they appear without movement.</p>
+<h3 id="all-settings">All settings</h3>
+<table>
+<tr><th>Tab</th><th>Settings</th></tr>
+<tr><td>General</td><td>Shortcut, Open at login, Join lines, Sound after copying</td></tr>
+<tr><td>Feedback</td><td>Show result in, Position, Duration, Marks, Messages</td></tr>
+<tr><td>Recognition</td><td>Read first</td></tr>
+</table>
+
+<h2 id="shortcuts">Keyboard shortcuts</h2>
+<table>
+<tr><th>Keys</th><th>Action</th></tr>
+<tr><td><kbd>⇧⌘2</kbd></td><td>Start a capture. You can change this shortcut</td></tr>
+<tr><td><kbd>Return</kbd></td><td>Capture the whole display during a selection</td></tr>
+<tr><td><kbd>Escape</kbd></td><td>Cancel a selection, or keep the current shortcut while recording</td></tr>
+<tr><td><kbd>⌘,</kbd></td><td>Open Settings from the menu or an open Keskin window</td></tr>
+<tr><td><kbd>⌘W</kbd></td><td>Close the window</td></tr>
+<tr><td><kbd>⌘Q</kbd></td><td>Quit Keskin</td></tr>
+</table>
+
+<h2 id="releases">Release notes</h2>
+<!-- New versions go here, at the top. -->
+<h3 id="v1-0">Version 1.0</h3>
+<p>The first release.</p>
+<ul>
+<li>Capture text from any area, or from a whole display.</li>
+<li>Copy tables with rows and columns.</li>
+<li>Read QR codes and barcodes in the same step.</li>
+<li>Detect every language supported by macOS text recognition.</li>
+<li>Join wrapped lines into paragraphs.</li>
+<li>Choose your shortcut, result messages, their wording and a sound.</li>
+</ul>
+</div></div>
+</div></div>
+</main>
+<footer class="foot"><div class="wrap">
+<nav aria-label="Footer"><a href="index.html">Home</a><a href="documentation.html">Documentation</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:mail@fedewiner.com">mail@fedewiner.com</a><a href="https://fedewiner.github.io/narrosa-site/">Narrosa</a></nav>
+<div class="sign"><a href="https://www.fedewiner.com" aria-label="Federico Winer"><img src="brand/fw-logo.svg?v=10" alt="FW" width="28" height="28"></a>
+<p>Copyright 2026 <a href="https://www.fedewiner.com">Federico Winer</a> (<a href="https://www.fedewiner.com">www.fedewiner.com</a>)</p></div>
+</div></footer>
+</body>
+</html>
