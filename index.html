@@ -10,11 +10,11 @@
 <meta property="og:title" content="Keskin: copy text from your screen">
 <meta property="og:description" content="A Mac menu bar app. Drag over any part of the screen, and the text, table or code in it is on your clipboard.">
 <meta property="og:url" content="https://fedewiner.github.io/keskin-site/">
-<meta property="og:image" content="https://fedewiner.github.io/keskin-site/images/share.png?v=3">
+<meta property="og:image" content="https://fedewiner.github.io/keskin-site/images/share.png?v=5">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="images/icon-64.png?v=3">
-<link rel="apple-touch-icon" href="images/icon-180.png?v=3">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="icon" type="image/png" href="images/icon-64.png?v=5">
+<link rel="apple-touch-icon" href="images/icon-180.png?v=5">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,10 +31,14 @@
 <p class="status">Coming soon to the Mac App Store</p>
 <p class="muted">Keskin for macOS 26 or later</p>
 </div>
-<figure><picture><source srcset="images/copied-dark.png" media="(prefers-reduced-motion: reduce)"><img class="shot" src="images/capture.gif" alt="Animation: a selection is dragged over a table, an error message and a QR code, and each is pasted as text" width="1060" height="610"></picture><figcaption>Press Shift-Command-2. Drag. Paste. Animated illustration.</figcaption></figure>
-<section aria-labelledby="tables"><h2 id="tables">A table stays a table.</h2>
-<figure><img class="shot" src="images/pasted-light.png" alt="A text window with the timetable pasted as a table with rows and columns" width="1520" height="584" style="width:min(100%,760px)" loading="lazy"><figcaption>Paste into Numbers, Excel, Pages, Notes or Mail with rows and columns intact.</figcaption></figure>
-</section>
+<div class="demo" role="group" aria-label="What Keskin copies">
+<input class="pause" type="checkbox" id="pause"><label class="pause-label" for="pause">Pause or play</label>
+<div class="stage">
+<div class="step"><h3>Tables</h3><div class="two"><div class="box pick" style="--d:0s"><p class="tag">On screen</p><table><tr><td>Boat</td><td>Departs</td><td>Seats</td></tr><tr><td>Heron</td><td>07:15</td><td>48</td></tr><tr><td>Tern</td><td>09:30</td><td>36</td></tr></table></div><div class="box result in" style="--d:1.8s"><p class="tag">Pasted, still a table</p><table><tr><td>Boat</td><td>Departs</td><td>Seats</td></tr><tr><td>Heron</td><td>07:15</td><td>48</td></tr><tr><td>Tern</td><td>09:30</td><td>36</td></tr></table></div></div></div>
+<div class="step"><h3>Error messages</h3><div class="two"><div class="box pick" style="--d:5s"><p class="tag">On screen</p><p><strong>The operation couldn’t be completed.</strong></p><p>Error -36: the file can’t be read.</p></div><div class="box  in" style="--d:6.8s"><p class="tag">Pasted</p><p class="code">The operation couldn’t be completed. Error -36: the file can’t be read.</p></div></div></div>
+<div class="step"><h3>QR codes</h3><div class="two"><div class="box pick" style="--d:10s"><p class="tag">On screen</p><svg class="qr" viewBox="-2 -2 25 25" role="img" aria-label="A QR code"><rect x="-2" y="-2" width="25" height="25" fill="#fff"/><path d="M0 8h1v1h-1zM0 9h1v1h-1zM1 11h1v1h-1zM3 8h1v1h-1zM3 9h1v1h-1zM3 12h1v1h-1zM4 8h1v1h-1zM4 10h1v1h-1zM5 8h1v1h-1zM5 9h1v1h-1zM5 11h1v1h-1zM6 8h1v1h-1zM6 9h1v1h-1zM6 10h1v1h-1zM6 12h1v1h-1zM7 8h1v1h-1zM7 10h1v1h-1zM7 11h1v1h-1zM8 0h1v1h-1zM8 1h1v1h-1zM8 5h1v1h-1zM8 6h1v1h-1zM8 7h1v1h-1zM8 9h1v1h-1zM8 10h1v1h-1zM8 11h1v1h-1zM8 12h1v1h-1zM8 13h1v1h-1zM8 15h1v1h-1zM8 16h1v1h-1zM8 20h1v1h-1zM9 2h1v1h-1zM9 7h1v1h-1zM9 8h1v1h-1zM9 9h1v1h-1zM9 10h1v1h-1zM9 12h1v1h-1zM9 14h1v1h-1zM10 0h1v1h-1zM10 2h1v1h-1zM10 3h1v1h-1zM10 6h1v1h-1zM10 9h1v1h-1zM10 10h1v1h-1zM10 14h1v1h-1zM10 15h1v1h-1zM10 18h1v1h-1zM11 2h1v1h-1zM11 5h1v1h-1zM11 6h1v1h-1zM11 7h1v1h-1zM11 9h1v1h-1zM11 12h1v1h-1zM11 13h1v1h-1zM11 14h1v1h-1zM11 15h1v1h-1zM11 16h1v1h-1zM11 19h1v1h-1zM12 0h1v1h-1zM12 1h1v1h-1zM12 2h1v1h-1zM12 5h1v1h-1zM12 6h1v1h-1zM12 7h1v1h-1zM12 8h1v1h-1zM12 11h1v1h-1zM12 12h1v1h-1zM12 13h1v1h-1zM12 14h1v1h-1zM12 17h1v1h-1zM12 20h1v1h-1zM13 9h1v1h-1zM13 10h1v1h-1zM13 11h1v1h-1zM13 14h1v1h-1zM13 17h1v1h-1zM13 19h1v1h-1zM14 8h1v1h-1zM14 9h1v1h-1zM14 11h1v1h-1zM14 12h1v1h-1zM14 13h1v1h-1zM14 15h1v1h-1zM14 16h1v1h-1zM14 18h1v1h-1zM15 8h1v1h-1zM15 11h1v1h-1zM15 12h1v1h-1zM15 15h1v1h-1zM15 16h1v1h-1zM15 17h1v1h-1zM15 20h1v1h-1zM16 9h1v1h-1zM16 17h1v1h-1zM16 18h1v1h-1zM17 8h1v1h-1zM17 11h1v1h-1zM17 13h1v1h-1zM17 16h1v1h-1zM17 17h1v1h-1zM17 18h1v1h-1zM17 20h1v1h-1zM18 15h1v1h-1zM18 19h1v1h-1zM18 20h1v1h-1zM19 11h1v1h-1zM19 13h1v1h-1zM19 14h1v1h-1zM19 16h1v1h-1zM19 17h1v1h-1zM19 19h1v1h-1zM19 20h1v1h-1zM20 9h1v1h-1zM20 11h1v1h-1zM20 12h1v1h-1zM20 14h1v1h-1zM20 17h1v1h-1zM20 19h1v1h-1z"/><path d="M0 0h7v7h-7zM1 1v5h5v-5zM2 2h3v3h-3z" fill-rule="evenodd"/><path d="M14 0h7v7h-7zM15 1v5h5v-5zM16 2h3v3h-3z" fill-rule="evenodd"/><path d="M0 14h7v7h-7zM1 15v5h5v-5zM2 16h3v3h-3z" fill-rule="evenodd"/></svg></div><div class="box  in" style="--d:11.8s"><p class="tag">Pasted</p><p class="code">https://example.com/tickets</p></div></div></div>
+</div>
+</div>
 <section aria-labelledby="features"><h2 id="features">What it does</h2>
 <div class="grid">
 <div><h3>Reads</h3><ul><li>All languages your Mac can recognize</li><li>Tables, with rows and columns</li><li>QR codes and barcodes</li><li>The language, found automatically</li></ul></div>
@@ -44,6 +48,7 @@
 </section>
 <section aria-labelledby="settings"><h2 id="settings">Yours, down to the word.</h2>
 <figure><img class="shot" src="images/settings-dark.png" alt="General settings: shortcut, open at login, join lines, sound after copying" width="1160" height="676" style="width:min(100%,640px)" loading="lazy"><figcaption>A few settings. Each one does something.</figcaption></figure>
+<figure style="width:min(100%,640px);margin-inline:auto"><a href="images/messages-dark.png"><img class="shot" src="images/messages-dark.png" alt="Feedback settings: position, duration and wording of the messages" width="1160" height="1196" loading="lazy"></a><figcaption>Say it your way.</figcaption></figure>
 </section>
 <section aria-labelledby="private"><h2 id="private">Nothing leaves your Mac.</h2>
 <p class="lead">Keskin reads on your Mac and discards the image right after. No internet connection. No account.</p>
